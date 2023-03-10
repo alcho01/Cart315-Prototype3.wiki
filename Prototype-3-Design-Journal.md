@@ -18,3 +18,13 @@ If I were to continue with this game, I would make the flashlight have a power l
 
 # Reference
 
+JumpScare Asset
+https://assetstore.unity.com/packages/3d/true-horror-crawler-70609
+
+Movement/Camera Setup
+https://assetstore.unity.com/packages/essentials/starter-assets-first-person-character-controller-urp-196525
+
+JumpScare Tutorial
+https://www.youtube.com/watch?v=v-cSaUGTLEY&t=400s&ab_channel=JimmyVegas
+
+
